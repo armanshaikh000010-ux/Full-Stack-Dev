@@ -13,7 +13,7 @@
         height: 350px;
         border: 2px solid black;
         width: 350px;
-       background:linear-gradient(pink,white)
+       background:linear-gradient(rgb(127, 36, 36),white)
      }
     /* .son2{
         border: 3px solid black;
@@ -25,8 +25,23 @@
         align-items: center;
         justify-content: center;
         height: 100vh;
+        background:linear-gradient(black,purple)
+        }
+        a:link,a:visited{
+             background-color: rgb(24, 18, 18);
+             color:white;
+             text-decoration: none;
+        }
+        a:hover,a:active{
+            background-color: gainsboro;
+            color: black;
+            border: 2px solid black;
+            border-radius: 10px;
+            padding-bottom: 5px;
+            text-decoration: none;
+            padding: top 5px; ;
+        }
 
-    }
 </style>
 <body>
     <div class="cls">
@@ -35,10 +50,10 @@
                 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpw-16ryYcgxjdXTY-4zlYeLEQMRnH4TPlCOmdozbR_A&s=10" height="50px" width="50px" alt="">
             </header>
             <h1>Student Login</h1>
-            <label for="">Enter your mail</label> <br>
-            <input type="text" value="enter"><br><br>
+            <label for="" >Enter your mail</label> <br>
+            <input type="text" placeholder="Enter" id="Email"><br><br>
             <label for="">password</label><br>
-            <input type="password" value="password"><br>
+            <input type="password" placeholder="password" id="password"><br>
                 <span>forgot password</span><br>
             <input type="button" value="enter">    
            <p>For more information </p>
@@ -47,6 +62,6 @@
         <!-- <div class="son2"> 
             <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSpw-16ryYcgxjdXTY-4zlYeLEQMRnH4TPlCOmdozbR_A&s=10" width="350px" height="350px" alt="">
         </div>
-    </div> -->
+    </div> 
 </body>
 </html>
