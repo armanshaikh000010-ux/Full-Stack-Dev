@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation</title>
+</head>
+<style>
+  .main{
+    border: 2xp solid black;
+    height: 120px;
+    width: 120px;
+    animation-name: Role;
+    position: absolute;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+  }
+  @keyframes Role {
+    0%{
+        top: 10px;
+        left: 10px;
+    }
+    50%{
+       rotate: 180deg;
+       top: 300px;
+       left: 300px;
+       border-radius: 70%;
+       background-color: burlywood;
+    }
+    100%{
+         top: 10px;
+        left: 10px;
+    }
+  }
+
+</style>
+<body>
+    <div class="main"></div>
+</body>
+</html>
